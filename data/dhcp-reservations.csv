@@ -1,0 +1,4 @@
+Name,ScopeId,IPAddress,ClientId,Description
+ATLAS-CL1,10.20.30.0,10.20.30.110,08-00-27-AA-BB-01,Workstation reservation for CL1
+ATLAS-CL2,10.20.30.0,10.20.30.111,08-00-27-AA-BB-02,Workstation reservation for CL2
+ATLAS-FS1,10.20.30.0,10.20.30.20,08-00-27-AA-BB-20,Member server reservation

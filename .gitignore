@@ -1,0 +1,17 @@
+# Generated evidence packages
+evidence/packages/*.zip
+
+# Generated no-VM runtime session folders
+evidence/reports/no-vm-*/
+
+# Logs
+logs/maintenance/*
+
+# Backups and baselines (runtime-generated, not source)
+backups/
+baselines/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
